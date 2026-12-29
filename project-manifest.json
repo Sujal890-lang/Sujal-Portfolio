@@ -1,0 +1,31 @@
+{
+  "project": "Sujal Kumar Portfolio",
+  "framework": "Next.js App Router",
+  "language": "TypeScript",
+  "styling": "Tailwind CSS import + custom responsive CSS",
+  "files": [
+    "package.json",
+    "tsconfig.json",
+    "next-env.d.ts",
+    "next.config.ts",
+    "postcss.config.mjs",
+    "eslint.config.mjs",
+    ".gitignore",
+    ".env.example",
+    "src/data/portfolio.ts",
+    "src/components/SectionHeading.tsx",
+    "src/components/Navbar.tsx",
+    "src/components/Hero.tsx",
+    "src/components/ProjectGrid.tsx",
+    "src/components/Skills.tsx",
+    "src/components/Experience.tsx",
+    "src/components/Contact.tsx",
+    "src/components/Footer.tsx",
+    "src/app/layout.tsx",
+    "src/app/page.tsx",
+    "src/app/not-found.tsx",
+    "src/app/globals.css",
+    "README.md",
+    "public/favicon.svg"
+  ]
+}
